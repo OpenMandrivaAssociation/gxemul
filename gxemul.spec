@@ -7,6 +7,11 @@ Summary:	Instruction-level machine emulator
 URL:		https://gavare.se/gxemul/
 Source0:	http://gavare.se/gxemul/src/%{name}-%{version}.tar.gz
 patch0:		gxemul-0.6.0.cstdlib.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(x11)
 
 %description
