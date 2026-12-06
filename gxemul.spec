@@ -25,7 +25,7 @@ Currently supported processors include ARM, MIPS, PowerPC, and SuperH.
 
 %prep
 %setup -q
-%patch0 -p1 -b .cstdlib
+%patch 0 -p1 -b .cstdlib
 
 %build
 # inlining should help for this kind of emulation project
